@@ -1,0 +1,3 @@
+/Users/sergejbas/Desktop/Paralel obch proth(Dekan)/Laba5/c++/build/CMakeFiles/lab5_threads_app.dir
+/Users/sergejbas/Desktop/Paralel obch proth(Dekan)/Laba5/c++/build/CMakeFiles/edit_cache.dir
+/Users/sergejbas/Desktop/Paralel obch proth(Dekan)/Laba5/c++/build/CMakeFiles/rebuild_cache.dir

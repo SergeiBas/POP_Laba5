@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/lab5_threads_app.dir/lab5_threads/lab5_threads.cpp.o -o lab5_threads_app  /opt/homebrew/opt/libomp/lib/libomp.dylib
